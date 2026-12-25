@@ -1,0 +1,5 @@
+2026-12-25 11:42:18,544 [INFO] w03: 開始請求：https://www.scrapethissite.com/pages/forms/
+2026-12-25 11:42:18,548 [DEBUG] urllib3.connectionpool: Starting new HTTPS connection (1): www.scrapethissite.com:443
+2026-12-25 11:42:19,284 [DEBUG] urllib3.connectionpool: https://www.scrapethissite.com:443 "GET /pages/forms/ HTTP/1.1" 200 None
+2026-12-25 11:42:19,409 [INFO] w03: 狀態碼=200 OK | Content-Type=text/html; charset=utf-8 | 編碼=utf-8 | 花費=0.74s
+2026-12-25 11:42:19,422 [INFO] w03: 已存檔 output.csv，共 25 列 9 欄
